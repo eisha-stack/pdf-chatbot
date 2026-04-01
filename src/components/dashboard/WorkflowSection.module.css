@@ -1,0 +1,84 @@
+.workflowSection {
+  margin-bottom: 64px;
+}
+
+.sectionTitle {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+}
+
+.sectionTitle::after {
+  content: '';
+  flex-grow: 1;
+  height: 1px;
+  background-color: var(--border-light);
+  margin-left: 24px;
+}
+
+.cardsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.card {
+  background-color: var(--bg-sidebar); /* very light grey background */
+  border-radius: 12px;
+  padding: 32px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+}
+
+.bgNumber {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 140px;
+  font-weight: 800;
+  color: #e2e8f0; /* very light grey for subtlety */
+  opacity: 0.4;
+  line-height: 1;
+  z-index: 0;
+  user-select: none;
+}
+
+.iconWrapper, .cardTitle, .cardDesc {
+  position: relative;
+  z-index: 1;
+}
+
+.iconWrapper {
+  width: 40px;
+  height: 40px;
+  background-color: white;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 12px;
+}
+
+.cardDesc {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
